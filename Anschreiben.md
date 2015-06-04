@@ -4,7 +4,7 @@ anbei unsere Semesterprojekt für Wai. Zum Projekt noch folgende Hinweise:
 
 Wir verwenden die Tabellen der Datenbank aus dem Labor, Gruppe 6.
 Die Anwendung beginnt das bildersammeln erstmals nach 5 Minuten im Rythmus.
-Falls alles läuft wie bei uns getest müssen Sie keine Pfade in der context.xml, log4j.prperties und quartz.properties vornehmen 
+Falls alles läuft wie bei uns getest müssen Sie keine Pfade in der context.xml, log4j.prperties und quartz.properties anpassen.
 - die Applikation sollte das selbst tun (hoffenltich).
 
 Die Anwendung startet mit einem nutzer angelegt:
